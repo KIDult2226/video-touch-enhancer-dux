@@ -2,7 +2,7 @@
 // @name         Video Touch Enhancer · Dux
 // @name:zh-CN   Video Touch Enhancer · Dux
 // @namespace    http://tampermonkey.net/
-// @version      0.2.0
+// @version      0.2.1
 // @description  Dux / Material 3 风格的网页视频触屏手势：单击显隐控制栏、双击播放暂停、长按 2× 快进、阻尼自适应横滑进度、左右 1/4 连续 ±10s 快进快退、左侧亮度 / 中间全屏 / 右侧音量，并带 mpv Dux 风格 HUD
 // @author       Zachariah (original) · Dux fork
 // @match        *://*/*
